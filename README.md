@@ -6,7 +6,7 @@
 - **기간** · 2026.11.27 ~ 2026.11.29 (22번 팀 · 4명)
 - **내 역할** · PM · UI/UX · Frontend
 - **영상** · [서비스 소개(2분 45초)](https://youtu.be/bW6Mq6foTAg)
-- **저장소** · 코드 저장소는 상품 · 후기 데이터의 재배포 조건 때문에 비공개다. 이 저장소에는 README와 화면만 공개한다.
+- **저장소** · 코드는 [ditto](https://github.com/Choi-jujuyeon/ditto)에 공개돼 있다. 이 저장소는 README와 화면만 모은 사본이다.
 
 ![Ditto — Meet your personal beauty twin.](docs/images/cover.png)
 
@@ -174,7 +174,7 @@
 
 ## 8. 팀의 핵심 기술
 
-**AI Twin 에이전트, AI 평가, 백엔드와 명세 문서는 팀원들이 만들었다.** 자세한 내용은 비공개 코드 저장소의 기술 상세 문서에 있다.
+**AI Twin 에이전트, AI 평가, 백엔드와 명세 문서는 팀원들이 만들었다.** 자세한 내용은 [코드 저장소의 기술 상세 문서](https://github.com/Choi-jujuyeon/ditto/blob/main/docs/기술-상세.md)에 있다.
 
 <details>
 <summary>팀원이 만든 기술 5가지와 AI 평가 결과 보기</summary>
@@ -224,14 +224,14 @@
 
 ## 11. 더 알아보기
 
-아래 문서는 비공개 코드 저장소에 있다.
+아래 문서는 [ditto 코드 저장소](https://github.com/Choi-jujuyeon/ditto)에 있다.
 
 | 문서 | 내용 |
 |---|---|
-| 기술 상세 | 팀 전체 기술 설명, AI 평가와 테스트, 데이터, 실행 방법, 프로젝트 구조 |
-| 디자인 화면 연결 | 22개 화면을 옮긴 방식, 연결한 API, 시연 준비 기록 |
-| 문서 목록 | 기획 · 명세 문서 전체 목록 |
+| [기술 상세](https://github.com/Choi-jujuyeon/ditto/blob/main/docs/기술-상세.md) | 팀 전체 기술 설명, AI 평가와 테스트, 데이터, 실행 방법, 프로젝트 구조 |
+| [디자인 화면 연결](https://github.com/Choi-jujuyeon/ditto/blob/main/docs/14-디자인-화면-연결.md) | 22개 화면을 옮긴 방식, 연결한 API, 시연 준비 기록 |
+| [문서 목록](https://github.com/Choi-jujuyeon/ditto/blob/main/docs/README.md) | 기획 · 명세 문서 전체 목록 |
 
 > 코드와 개발 문서에는 개발 당시 이름인 Trend Twin이 남아 있다. 서비스 이름은 발표 직전에 Ditto로 정했다.
 >
-> 상품과 후기 데이터는 Kaggle의 "Sephora Products and Skincare Reviews"(v2)에서 왔다. 원 판매처의 약관 아래에서 재배포가 허용되는지 확인하지 못해 코드 저장소를 비공개로 둔다. 이 저장소의 화면에 나오는 상품 이름은 시연용 가명이다.
+> 상품과 후기 데이터는 Kaggle의 [Sephora Products and Skincare Reviews](https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews)(Nady Inky, v2)에서 왔고, 라이선스는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)이다. 필요한 상품만 골랐고, 후기 908,209건은 원문 없이 별점 · 피부 타입 · 작성일 같은 메타데이터만 담았다. 이 저장소의 화면에 나오는 상품 이름은 시연용 가명이다.
